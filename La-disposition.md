@@ -20,7 +20,7 @@ Afin de réaliser la disposition, plusieurs outils seront utilisés :
 
 ## La disposition choisie
 
-<div align="center"><img src="https://i.imgur.com/VurD0pc.png" width="358"></div>
+<div align="center"><img src="https://i.imgur.com/PeqeNql.png" width="358"></div>
 
 ### Caractéristiques de la disposition
 

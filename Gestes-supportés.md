@@ -20,6 +20,10 @@ La touche est activée, et se désactivera à la prochaine saisie de caractère.
 
 Une popup permet d’afficher les caractères secondaires.
 
+### Sur la touche `Suppr`
+
+La touche maintenue appuyée effacera les caractères un à un, à une vitesse constante.
+
 
 ## Appui double
 
